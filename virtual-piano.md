@@ -1,3 +1,5 @@
+[Описание задания](https://rolling-scopes-school.github.io/stage1/#/tasks/virtual-piano)
+
 ### Методы поиска элементов
 
 Для поиска элементов используем методы `querySelector` и `querySelectorAll`.
